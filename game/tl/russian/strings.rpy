@@ -262,190 +262,190 @@ translate russian strings:
     new "[[ФУМИКО] У меня ОЧЕНЬ плотный график."
 
     old "Mika jumped in quickly, mistaking my smirk for annoyance.."
-    new "Мика поспешила вмешаться, приняв мою ухмылку за раздражение."
+    new "Мика поспешила вмешаться, приняв мою ухмылку за упрёк в её сторону."
 
     old "[[МИКА] I'm sorry. I was rushing here a-and..."
-    new "[[МИКА] Прости меня, я бежала сюда со всех ног..."
+    new "[[МИКА] Прости меня, я мчалась сюда со всех ног и..."
 
     old "[[МИКА] My mom was still at the house, so I was waiting for her to leave first."
-    new "[[МИКА] Mi mamá todavía estaba en casa, así que esperé a que saliera."
+    new "[[МИКА] Моя мама всё ещё была дома, так что я ждала, пока она уйдёт первой."
 
     old "[[МИКА] Luckily, she had something to do with my dad. I was really worried she was going to stay home and I didn't want her to..."
-    new "[[МИКА] Por suerte tenía algo que hacer con mi papá. Me preocupaba mucho que se quedara y no quería que..."
+    new "[[МИКА] К счастью у неё были какие-то дела с отцом. Я так сильно волновалась, что она может остаться дома и я не хотела, чтобы она..."
 
     old "She stopped herself, then sighed loudly."
-    new "Se interrumpió y soltó un largo suspiro."
+    new "Она остановилась и громко вздохнула."
 
     old "[[МИКА] ...you know how she is, right?"
-    new "[[МИКА] ...ya sabes cómo es ella, ¿verdad?"
+    new "[[МИКА] ...ты же знаешь, какая она, да?"
 
     old "Her eyes landed on me. "
-    new "Sus ojos se posaron sobre mí."
+    new "Она взглянула на меня. "
 
     old "Already, I knew I should start apologizing, before she took me too seriously."
-    new "Ya sabía que tenía que disculparme antes de que se tomara la broma demasiado en serio."
+    new "Я знала, что мне нужно было начать извиняться, пока она не приняла это слишком серьёзно."
 
     old "[[ФУМИКО] I was kidding by the way."
-    new "[[ФУМИКО] Por cierto, estaba bromeando."
+    new "[[ФУМИКО] К слову, я просто шутила."
 
     old "I reached over to rub my neck, but feeling a wince of pain, I stopped."
-    new "Me llevé una mano al cuello para frotármelo, pero me detuve al sentir una punzada de dolor."
+    new "Я потянулась, чтобы потереть шею, но почувствовав сильную боль, остановилась."
 
     old "[[ФУМИКО] I obviously wouldn't leave you just because you were 10 minutes late."
-    new "[[ФУМИКО] Obviamente no te dejaría plantada solo por llegar diez minutos tarde."
+    new "[[ФУМИКО] Конечно, я не брошу тебя, просто потому что ты опоздала на 10 минут."
 
     old "[[ФУМИКО] And yeah, of course I know how your mom is. She's...well..."
-    new "[[ФУМИКО] Y sí, claro que sé cómo es tu mamá. Es... bueno..."
+    new "[[ФУМИКО] И да, конечно, я знаю, какая у тебя мама. Она...ну..."
 
     old "Her face scrunched up, as if she was recalling a bad taste in her mouth."
-    new "Arrugó la cara, como si recordara un sabor desagradable."
+    new "Её лицо сморщилось, как будто она вспомнила неприятный вкус."
 
     old "Right, she's probably thinking about that day..."
-    new "Claro, seguramente está pensando en aquel día..."
+    new "Наверное она думает о том дне..."
 
     old "The last time I saw her."
-    new "La última vez que la vi."
+    new "Последний раз, когда мы виделись."
 
     old "The sun was casting down on both of us. It really seemed like autumn wasn't coming fast enough."
-    new "El sol caía sobre nosotras. De verdad parecía que el otoño tardaba una eternidad en llegar."
+    new "Солнце светило прямо на нас двоих. Казалось, осень наступает уж слишком медленно."
 
     old "{i}And then I saw you with your mom—{/i}"
-    new "{i}Y entonces te vi con tu mamá...{/i}"
+    new "{i}А потом я увидела тебя с твоей мамой-{/i}"
 
     old "{i}I really thought there was no way things could turn around.{/i}"
-    new "{i}Creí de verdad que ya no había forma de arreglar las cosas.{/i}"
+    new "{i}Я действительно не думала, что всё может так закрутиться.{/i}"
 
     old "{i}In trust, I actually assumed that it was over. Not at least until you called me.{/i}"
-    new "{i}Sinceramente, pensé que todo había terminado. Al menos hasta que me llamaste.{/i}"
+    new "{i}Если честно, я думала, что всё кончено. По крайней мере, до того момента, как ты мне позвонила.{/i}"
 
     old "It was luckily the last day I had paid for service. Just after sending off money to the charnel, I got her phone call."
-    new "Por suerte, era el último día que tenía pagada la línea telefónica. Justo después de enviar dinero a la funeraria, recibí su llamada."
+    new "К счастью, это был последний день, за который было уплачено. Сразу после того, как я заплатила моргу, она позвонила мне."
 
     old "I assumed at first that she wanted to talk about it—whatever you wanted to call it."
-    new "Al principio supuse que quería hablar de aquello... como fuera que quisiéramos llamarlo."
+    new "Поначалу я решила, что она хочет поговрить про это - уж не знаю, как это лучше назвать."
 
-    old "But even mentioning it now, it was clear that МИКА wasn't comfortable about talking about it."
-    new "Pero estaba claro que a МИКА no le resultaba cómodo hablar del tema, ni siquiera ahora."
+    old "But even mentioning it now, it was clear that Mika wasn't comfortable about talking about it."
+    new "Но вспоминая это сейчас, было видно, что Мике не комфортно говорить об этом."
 
     old "Neither was I though, to be fair."
-    new "Y, siendo sincera, a mí tampoco."
+    new "И мне тоже, если честно."
 
     old "It's okay, we don't have to talk about sad things if you don't want to."
-    new "No pasa nada, no tenemos por qué hablar de cosas tristes si no quieres."
+    new "Это нормально, мы не должны говорить о грустных вещах, если не хочется."
 
     old "Let's just forget about it, alright?"
-    new "Mejor olvidémoslo, ¿sí?"
+    new "Давай просто об этом забудем, ок?"
 
     old "I resolved to smile, taking in the cold morning air."
-    new "Me obligué a sonreír mientras respiraba el aire frío de la mañana."
+    new "Я заставила себя улыбнуться, вдыхая холодный воздух."
 
     old "[[ФУМИКО] The snow's beautiful, isn't it?"
-    new "[[ФУМИКО] La nieve es preciosa, ¿no?"
+    new "[[ФУМИКО] Снег такой красивый, правда?"
 
     old "I gestured meaninglessly at the scene around us. "
-    new "Hice un gesto sin mucho sentido hacia el paisaje que nos rodeaba."
+    new "Я бесцельно обвела рукой всё вокруг."
 
     old "The sugar-topped swings and pine trees were already beginning to bulge from the wind. "
-    new "Los columpios y los pinos cubiertos de nieve, como si tuvieran azúcar encima, ya empezaban a agitarse con el viento."
+    new "Покрытые сахаром качели и сосны уже начинали прогибаться под порывами ветра."
 
     old "Taken aback, she returned my smile, seeming a bit pleased with herself."
-    new "Sorprendida, me devolvió la sonrisa, como si se sintiera un poco orgullosa."
+    new "Растерявшись, она ответила мне улыбкой, но в её глазах читалось лёгкое самодовольство."
 
     old "[[МИКА] It really is."
-    new "[[МИКА] Sí que lo es."
+    new "[[МИКА] Да, очень."
 
     old "[[МИКА] I never thought I'd see this much snow. Every winter feels warmer than the last."
-    new "[[МИКА] Nunca imaginé que vería tanta nieve. Cada invierno parece más cálido que el anterior."
+    new "[[МИКА] Я никогда не думала, что увижу так много снега. Каждая зима ощущалась теплее предыдущей."
 
     old "[[МИКА] I think last year, we only had one snowstorm and that was it. And now, this year—"
-    new "[[МИКА] Creo que el año pasado solo hubo una tormenta de nieve. Y ahora, este año..."
+    new "[[МИКА] Кажется, в прошлом году была лишь одна метель, и всё. А в этом году-"
 
     old "[[ФУМИКО] Well, it fluctuates a lot. Climate change just makes everything more...hm...."
-    new "[[ФУМИКО] Bueno, varía mucho. El cambio climático hace que todo sea más... mmm..."
+    new "[[ФУМИКО] Ну, всё постоянно меняется. Из-за изменения климата погода стала какой-то...хм.."
 
     old "[[ФУМИКО] ...what's the word again?"
-    new "[[ФУМИКО] ...¿cómo era la palabra?"
+    new "[[ФУМИКО] ...как бы сказать?"
 
     old "I glanced down at my shoes, trying to find the right words."
-    new "Bajé la mirada hacia mis zapatos, buscando las palabras adecuadas."
+    new "Я кинула взгляд на свои ботинки, пытаясь найти нужные слова."
 
     old "[[МИКА] Cat got your tongue?"
-    new "[[МИКА] ¿Te comió la lengua el gato?"
+    new "[[МИКА] Язык проглотила?"
 
     old "[[ФУМИКО] No, I think it's just the brain fog."
-    new "[[ФУМИКО] No, creo que tengo la mente un poco nublada."
+    new "[[ФУМИКО] Да нет, я просто сегодня как в тумане."
 
     old "Her eyes squinched into thin lines."
-    new "Entrecerró los ojos hasta dejarlos convertidos en finas líneas."
+    new "Её глаза сощурила, превратившись в две узкие щелочки."
 
     old "[[МИКА] Don't worry. You're doing fine."
-    new "[[МИКА] No te preocupes. Lo estás haciendo bien."
+    new "[[МИКА] Не переживай, ты молодец."
 
     old "[[ФУМИКО] No, not too long."
-    new "[[ФУМИКО] No, no demasiado."
+    new "[[ФУМИКО] Да нет, не так и долго."
 
     old "[[ФУМИКО] I actually just got here."
-    new "[[ФУМИКО] La verdad es que acabo de llegar."
+    new "[[ФУМИКО] По правде говоря, я сама только пришла."
 
     old "[[МИКА] It snowed so much last night! Isn't it beautiful?"
-    new "[[МИКА] ¡Anoche nevó muchísimo! ¿No es precioso?"
+    new "[[МИКА] Вчера ночью выпало столько снега! Разве это не прекрасно?"
 
     old "She gestured around us."
-    new "Señaló todo lo que nos rodeaba."
+    new "Она обвела рукой всё вокруг."
 
     old "I looked around at the playground, but there was nothing particular about it that stood out to me."
-    new "Miré los juegos del parque, pero nada en particular me llamó la atención."
+    new "Я посмотрела на детскую площадку, но там не было чего-то сверх, что могло бы меня удивить."
 
     old "[[ФУМИКО] It is..."
-    new "[[ФУМИКО] Sí, es lindo..."
+    new "[[ФУМИКО] Это..."
 
     old "[[МИКА] I never thought I'd see this much snow."
-    new "[[МИКА] Nunca imaginé que vería tanta nieve."
+    new "[[МИКА] Я никогда не думала, что увижу так много снега."
 
     old "[[МИКА] Every winter feels warmer than the last."
-    new "[[МИКА] Cada invierno parece más cálido que el anterior."
+    new "[[МИКА] Каждая зима ощущалась теплее предыдущей."
 
     old "[[МИКА] I think last year, we only had one snowstorm and that was it."
-    new "[[МИКА] Creo que el año pasado solo hubo una tormenta de nieve y nada más."
+    new "[[МИКА] Кажется, в прошлом году была лишь одна метель, и всё."
 
     old "[[ФУМИКО] Well, it fluctuates a lot. The weather patterns are getting more extreme."
-    new "[[ФУМИКО] Bueno, varía mucho. Los patrones del clima son cada vez más extremos."
+    new "[[ФУМИКО] Ну, всё постоянно меняется. Погода становится всё более экстремальной."
 
     old "[[МИКА] Hm, I suppose you're right..."
-    new "[[МИКА] Mmm, supongo que tienes razón..."
+    new "[[МИКА] Да, наверное ты права."
 
     old "[[МИКА] —oh!"
-    new "[[МИКА] ¡Ah!"
+    new "[[МИКА] -ох!"
 
     old "She clasped her palms together."
-    new "Juntó las palmas de las manos."
+    new "Она сложила ладони вместе."
 
     old "[[МИКА] Let's do it!"
-    new "[[МИКА] ¡Hagámoslo!"
+    new "[[МИКА] Давай сделаем это!"
 
     old "[[ФУМИКО] ...do what?"
-    new "[[ФУМИКО] ...¿hacer qué?"
+    new "[[ФУМИКО] ...сделаем что?"
 
     old "[[МИКА] Let's go take a trip to the mountains."
-    new "[[МИКА] Vamos de viaje a las montañas."
+    new "[[МИКА] Поехали в горы!"
 
     old "[[ФУМИКО] A...mountain trip?"
-    new "[[ФУМИКО] ¿Un... viaje a las montañas?"
+    new "[[ФУМИКО] В...горы?"
 
     old "She nodded."
-    new "Asintió."
+    new "Она кивнула."
 
     old "[[МИКА] That's one place where you'll always find snow!"
-    new "[[МИКА] ¡Allá siempre vas a encontrar nieve!"
+    new "[[МИКА] Это место, в котором всегда можно найти снег!"
 
     old "[[МИКА] It's lots of fun! I used to do it with my cousins when we were younger."
-    new "[[МИКА] ¡Es divertidísimo! Iba con mis primos cuando éramos más chicas."
+    new "[[МИКА] Это супер весело! Мы с кузинами часто туда ездили в детстве."
 
     old "[[МИКА] I have a bunch of camping equipment, though we can also get a cabin too if you're not the outdoorsy type."
-    new "[[МИКА] Tengo un montón de equipo para acampar, aunque también podemos alquilar una cabaña si no te gusta tanto estar al aire libre."
+    new "[[МИКА] У меня есть полно походного снаряжения. Думаю мы даже можем снять хижину, если ты конечно не дитя природы."
 
     old "[[МИКА] Though I'm quite good at setting up the tent now and making a small fire. If you cook, I can pretty much do the rest."
-    new "[[МИКА] Ahora soy bastante buena armando la carpa y encendiendo una fogata. Si tú cocinas, yo puedo encargarme prácticamente de todo lo demás."
+    new "[[МИКА] "
 
     old "[[ФУМИКО] I mean, I guess so."
     new "[[ФУМИКО] Bueno, supongo que sí."
