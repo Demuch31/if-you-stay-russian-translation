@@ -445,49 +445,49 @@ translate russian strings:
     new "[[МИКА] У меня есть полно походного снаряжения. Думаю мы даже можем снять хижину, если ты конечно не дитя природы."
 
     old "[[МИКА] Though I'm quite good at setting up the tent now and making a small fire. If you cook, I can pretty much do the rest."
-    new "[[МИКА] "
+    new "[[МИКА] А ещё я умею ставить палатку и разводить огонь. Ты можешь только готовить, а я займусь всем остальным."
 
     old "[[ФУМИКО] I mean, I guess so."
-    new "[[ФУМИКО] Bueno, supongo que sí."
+    new "[[ФУМИКО] Ну, наверное, да."
 
     old "[[МИКА] ...we'll both be adults next year. We can do whatever we want by then."
-    new "[[МИКА] ...el año que viene las dos seremos adultas. Entonces podremos hacer lo que queramos."
+    new "[[МИКА] ...в следующем году мы станем совершеннолетними. Сможем делать всё, что только придёт в голову."
 
     old "{i}Adults, huh...{/i}"
-    new "{i}Adultas, ¿eh...?{/i}"
+    new "{i}Совершеннолетними, да...{/i}"
 
     old "It really sounded nice, now saying it out loud. "
-    new "Decirlo en voz alta hacía que sonara realmente bonito."
+    new "Сейчас эти слова звучат даже хорошо."
 
     old "Even though we're both seventeen now, it was possible that we could look really different ten years from now once we trade our school uniforms for business suits. "
-    new "Aunque las dos teníamos diecisiete años, era posible que dentro de diez nos viéramos muy diferentes, cuando cambiáramos los uniformes escolares por trajes de oficina."
+    new "Несмотря на то, что нам по семнадцать лет, мы можем очень сильно измениться по прошествию 10 лет, обменяв нашу школьную форму на деловые костюмы."
 
-    old "{i}Will I still recognize МИКА though?{/i}"
-    new "{i}¿Podré reconocer a МИКА todavía?{/i}"
+    old "{i}Will I still recognize Mika though?{/i}"
+    new "{i}Буду ли я помнить о ней?{/i}"
 
     old "[[МИКА] Hm, I suppose that means we probably rent a car."
-    new "[[МИКА] Mmm, supongo que entonces tendremos que alquilar un auto."
+    new "[[МИКА] Хм, думаю мы можем взять машину в аренду."
 
     old "She pursed her lips together, suddenly unsure."
-    new "Frunció los labios, de pronto insegura."
+    new "Она сжала свои губы вместе от неуверенности."
 
     old "[[МИКА] Though I don't know how to drive yet so maybe that's not realistic."
-    new "[[МИКА] Aunque todavía no sé manejar, así que quizá no sea muy realista."
+    new "[[МИКА] А хотя это бред, я же не умею водить машину."
 
     old "[[МИКА] We could take a shuttle perhaps. Mountain bikes can work too if you're up for that."
-    new "[[МИКА] Podríamos tomar un transporte hasta allá. También servirían unas bicicletas de montaña, si te animas."
+    new "[[МИКА] Можно поехать автобусом, или на горном велике, если ты конечно захочешь."
 
     old "She muttered something else to herself, but it was barely audible over the wind's moaning."
-    new "Murmuró algo más para sí misma, pero apenas se escuchaba entre los silbidos del viento."
+    new "Она пробубнила что-то ещё, но из-за стонов ветра я не смогла разобрать ни слова."
 
     old "Next year..."
-    new "El año que viene..."
+    new "В следующем году..."
 
-    old "МИКА, you know what's going to happen after this, right?"
-    new "МИКА, sabes lo que va a pasar después de esto, ¿verdad?"
+    old "Mika, you know what's going to happen after this, right?"
+    new "Мика, ты же знаешь, что должно произойти, да?"
 
     old "Without meaning to, I nodded, hoping to cut the conversation short before it dragged out any longer."
-    new "Asentí casi sin darme cuenta, esperando poner fin a la conversación antes de que se prolongara demasiado."
+    new ""
 
     old "[[ФУМИКО] Definitely, let's see it together."
     new "[[ФУМИКО] Claro, vayamos juntas."
