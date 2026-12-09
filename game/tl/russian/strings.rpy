@@ -487,178 +487,178 @@ translate russian strings:
     new "Мика, ты же знаешь, что должно произойти, да?"
 
     old "Without meaning to, I nodded, hoping to cut the conversation short before it dragged out any longer."
-    new ""
+    new "Не задумываясь я кивнула, надеясь, смогу закончить этот диалог, пока не поздно."
 
     old "[[ФУМИКО] Definitely, let's see it together."
-    new "[[ФУМИКО] Claro, vayamos juntas."
+    new "[[ФУМИКО] Конечно, давай посмотрим вместе."
 
     old "[[МИКА] Yay!"
-    new "[[МИКА] ¡Síí!"
+    new "[[МИКА] Ура!"
 
-    old "Feeling a bit tired, МИКА lifted the button along the shaft of the umbrella, collapsing it, then stuck it inside one of her inner pockets."
-    new "Algo cansada, МИКА deslizó el botón del mango del paraguas para cerrarlo y luego lo guardó en uno de sus bolsillos interiores."
+    old "Feeling a bit tired, Mika lifted the button along the shaft of the umbrella, collapsing it, then stuck it inside one of her inner pockets."
+    new "Чувствуя усталось, Мика потянула за кнопку вдоль зонтика, свернув его, а затем сложила его в один из своих внутренних карманов."
 
     old "[[МИКА] There we go. Much better."
-    new "[[МИКА] Listo. Mucho mejor."
+    new "[[МИКА] Так то лучше."
 
     old "[[ФУМИКО] So your parents were fine with you leaving your house on a whim?"
-    new "[[ФУМИКО] Entonces, ¿tus padres no tuvieron problema con que salieras de casa así, de repente?"
+    new "[[ФУМИКО] Получается твои родители не были против того, что ты ушла из дома по своей прихоти?"
 
     old "[[ФУМИКО] They don't think it's suspicious?"
-    new "[[ФУМИКО] ¿No les parece sospechoso?"
+    new "[[ФУМИКО] Они не думают, что это подозрительно?"
 
     old "[[МИКА] I told them I was out studying."
-    new "[[МИКА] Les dije que salía a estudiar."
+    new "[[МИКА] Я сказала им, что пойду учиться."
 
     old "[[МИКА] They've been worried about my grades, so I told them I was meeting with a tutor."
-    new "[[МИКА] Están preocupados por mis notas, así que les conté que iba a reunirme con una profesora particular."
+    new "[[МИКА] Они переживали о моих оценках, так что я сказала им, что пойду на встречу с репетитором."
 
     old "[[МИКА] You can be my tutor. Right, Ms. President?"
-    new "[[МИКА] Tú puedes ser mi profesora. ¿Verdad, señora presidenta?"
+    new "[[МИКА] Ты же можешь быть мои репетитором. Да, миссис Президент?"
 
     old "[[ФУМИКО] You didn't get the memo? I'm no longer your student body president."
-    new "[[ФУМИКО] ¿No te enteraste? Ya no soy la presidenta del consejo estudiantil."
+    new "[[ФУМИКО] Ты не получила моего сообщения? Я больше не президент студ. совета."
 
     old "[[МИКА] Well, to me, you're still the president."
-    new "[[МИКА] Bueno, para mí sigues siendo la presidenta."
+    new "[[МИКА] Знаешь, для меня ты всё ещё президент."
 
     old "[[ФУМИКО] I appreciate it."
-    new "[[ФУМИКО] Te lo agradezco."
+    new "[[ФУМИКО] Спасибо."
 
     old "[[МИКА] Has anyone told you who's the new president yet?"
-    new "[[МИКА] ¿Alguien te contó quién es la nueva presidenta?"
+    new "[[МИКА] Тебе уже кто-нибудь сказал, кто сменил тебя?"
 
     old "[[ФУМИКО] I haven't been back to school in over a month now. But I can guess who."
-    new "[[ФУМИКО] Hace más de un mes que no vuelvo a la escuela. Pero puedo imaginarme quién es."
+    new "[[ФУМИКО] Я не возвращалась в школу уже больше месяца, но могу предположить."
 
     old "She looked around carefully, then using her best {i}keep it on the down{/i} low voice—."
-    new "Miró a su alrededor con cautela y luego habló con su mejor voz de {i}esto queda entre nosotras{/i}..."
+    new "Она осторожно посмотрела по сторонам, после, используя свой {i}держи это в секрете{/i} низкий голос-."
 
     old "[[МИКА] It's...Gabrielle."
-    new "[[МИКА] Es... Gabrielle."
+    new "[[МИКА] Это... Габриэль."
 
     old "My heart sank at the mention of her, though nothing about it surprised me logically."
-    new "Se me cayó el alma a los pies al escuchar su nombre, aunque, si lo pensaba con lógica, no me sorprendía."
+    new "От её упоминания у меня защемило сердце, хотя с логической стороны я не удивилась."
 
     old "I responded cooly:"
-    new "Respondí con frialdad:"
+    new "Я ответила холодно:"
 
     old "[[ФУМИКО] Expected."
-    new "[[ФУМИКО] Era de esperar."
+    new "[[ФУМИКО] Ожидаемо."
 
     old "Gabrielle..."
-    new "Gabrielle..."
+    new "Габриэль..."
 
     old "My right hand woman in the student council."
-    new "Mi mano derecha en el consejo estudiantil."
+    new "Моя правая рука в студенческом совете."
 
     old "A talented violinist with a strong academic track record (second to mine—though it's no good to brag) at our school and a lively personality, she had every intention to get into a prestigious music university and play for a major orchestra."
-    new "Era una violinista talentosa, con un expediente académico excelente (solo por debajo del mío, aunque no está bien presumir) y una personalidad alegre. Estaba decidida a entrar en una prestigiosa universidad de música y tocar en una gran orquesta."
+    new "Талантливая скрипачка с высокими академическими достижениями (вторая после меня, есть чем похвастаться), с оживлённым характером. Она имела все шансы попасть в престижным музыкальный университет и играть в крупном оркестре."
 
     old "By all means, she was a juggernaut. Somebody who really cared about her own success and would do anything to achieve her dreams."
-    new "Sin duda era imparable. Alguien que valoraba muchísimo su éxito y haría lo que fuera necesario para cumplir sus sueños."
+    new "Вне всяких сомнений, она имела большую силу духа. Она была тем, кто всегда шёл вперёд, и готов был на всё, чтобы достичь свои мечты."
 
     old "Evidently, she found me boring when she first met me."
-    new "Al parecer, cuando me conoció, le resulté aburrida."
+    new "Ясное дело, она решила, что я скучная, когда мы впервые встретились."
 
     old "The few times I tried to approach her during homeroom were met with dry stares. I assumed that meant she didn't like me and maybe I was right to think that."
-    new "Las pocas veces que intenté acercarme a ella durante la clase, solo recibí miradas frías. Supuse que no le caía bien, y tal vez tenía razón."
+    new "Те пару раз, когда я пыталась поговорить с ней в классе, заканчивались сухим взглядом. Я предположила, что я ей не нравилюсь и наверное я была права на счёт этого."
 
     old "Only once I started joining committee groups and topping the exam leaderboards did she even try to acknowledge me."
-    new "No empezó a prestarme atención hasta que me uní a varias comisiones y empecé a encabezar las listas de mejores calificaciones."
+    new "Только после того, как я присоединилась в группу комитета и начала получать высшие балы на экзаменах, она начала замечать меня."
 
     old "By the end of our first year, she latched on to me hard, counted me into her big friend group, and we both ran for student council together at the end of our second year, winning by a wide margin."
-    new "Al terminar nuestro primer año, se volvió inseparable de mí, me incluyó en su gran grupo de amigas y, al final del segundo año, nos presentamos juntas a las elecciones del consejo estudiantil. Ganamos por una amplia mayoría."
+    new "В конце первого года, она уж слишком сильно зафискировалась на мне, даже записала меня в свою группу друзей. В конце второго года мы оба решили баллотироватся в студ. совет и победили с большим отрывом."
 
     old "Though it was obvious to anyone that we were very different, we had some similarities."
-    new "Aunque cualquiera podía ver que éramos muy diferentes, teníamos algunas cosas en común."
+    new "Хоть это всем было ясно, что мы разные, но у нас всё таки были небольшие сходства."
 
     old "Like the fact that we were bad at being genuine. "
-    new "Como que a las dos nos costaba ser sinceras con los demás."
+    new "Например мы обе были не искреними."
 
     old "I suppose that made us best friends."
-    new "Supongo que eso nos convirtió en mejores amigas."
+    new "Думаю, это и сделало нас лучшими друзьями."
 
     old "[[МИКА] No one protested either. Even though clearly you were the one doing all the work too."
-    new "[[МИКА] Y nadie protestó. Aunque era evidente que tú también hacías todo el trabajo."
+    new "[[МИКА] Никто не протестовал, даже учитывая тот факт, что ты делала всю работу."
 
     old "[[МИКА] I wish someone would have said something."
-    new "[[МИКА] Ojalá alguien hubiera dicho algo."
+    new "[[МИКА] Хотела бы я, чтобы кто-то что-то сказал."
 
     old "{i}You could have—{/i}"
-    new "{i}Tú podrías haberlo hecho...{/i}"
+    new "{i}Ты могла-{/i}"
 
     old "The thought spruced up in me. I shut my mouth real quickly."
-    new "El pensamiento surgió en mi cabeza. Cerré la boca de inmediato."
+    new "Меня осенило, и я быстро закрыла свой рот."
 
     old "[[МИКА] I just wish someone said something."
-    new "[[МИКА] Solo quisiera que alguien hubiera dicho algo."
+    new "[[МИКА] Просто хотелось, чтобы кто-то что-то сказал."
 
     old "[[ФУМИКО] It's fine. Really."
-    new "[[ФУМИКО] Está bien. De verdad."
-
+    new "[[ФУМИКО] Всё нормально, правда."
+ 
     old "Was it really fine?"
-    new "¿De verdad estaba bien?"
+    new "На самом ли деле это нормально?"
 
     old "I mean, they were going out of their way to hurt me."
-    new "Quiero decir, se esforzaban muchísimo en hacerme daño."
+    new "Я имею ввиду, они ишли на всё, лишь бы сделать мне больно."
 
     old "First, it started with the rumors. "
-    new "Primero empezaron los rumores."
+    new "Сначала всё началось со сплетней."
 
-    old "{i}ФУМИКО's a lesbian?{w} She's dating a girl.{w} No way, no way!{i}"
-    new "{i}¿ФУМИКО es lesbiana?{w} Está saliendo con una chica.{w} ¡No puede ser, no puede ser!{i}"
+    old "{i}Fumiko's a lesbian?{w} She's dating a girl.{w} No way, no way!{i}"
+    new "{i}Фумико лесбиянка?{w} Она встречается с девушкой.{w} Быть того не может!{i}"
 
     old "Then it became harassment. It was mostly verbal, but sometimes, it got physical. "
-    new "Después llegó el acoso. Casi siempre era verbal, pero a veces se volvía físico."
+    new "Потом это переросло в домогательство. В большинстве случаев вербальное, хотя иногда оно превращалось в физическое. "
 
     old "Especially the boys who thought they could turn me over by pulling my hair by the scalp or cutting up my gym clothes when they thought I wasn't looking."
-    new "Sobre todo por parte de los chicos que creían que podían hacerme cambiar de orientación tirándome del pelo o cortándome la ropa de gimnasia cuando pensaban que no los veía."
+    new "Особенно мальчики, которые думали, что могут дёргать меня за волосы или порезать мою спортивную одежду, пока думали, то я не не вижу."
 
     old "Though the girls weren't any better. Most of them made up stories about me. They were like the ones you would read in tabloids."
-    new "Aunque las chicas no eran mejores. La mayoría inventaba historias sobre mí, como las que aparecen en las revistas de chismes."
+    new "Хотя девушки не были лучше. Большинство из них придумывали о мне истории. Такие истории, которые можно прочитать в бульварной прессе."
 
     old "Sometimes, they posted them on the school's BBS. But mostly, they shared them with each other, in person, loudly, just so I could hear them."
-    new "A veces las publicaban en el foro de la escuela. Pero, sobre todo, las contaban entre ellas en voz alta y en persona, para asegurarse de que yo las escuchara."
+    new "Иногда, они вешали их на школьной доске объявлений. Но чаще всего, они рассказывали их друг другу, громко, так, чтобы я могла их услашать."
 
     old "By the end of the month, I was being asked discreetly by my homeroom teacher to drop out of school for my own safety. "
-    new "Al terminar el mes, mi profesora titular me sugirió discretamente que dejara la escuela por mi propia seguridad."
+    new "К концу месяца, мой классный руководитель попросил меня бросить школу, для моей же безопасности."
 
     old "Of course, I knew she was only doing that, because she didn't want to bother with me. I knew secretly she was spreading rumors just like that too with the teachers when they thought I wasn't looking."
-    new "Por supuesto, yo sabía que lo hacía porque no quería tener que lidiar conmigo. También sabía que, a escondidas, ella difundía rumores entre los profesores cuando creían que yo no los veía."
+    new "Я знала, что она это делает, лишь бы не связываться со мной. Я знала, что она, как и остальные учителя, распрастроняли про меня сплетни, думая, что я не знаю."
 
     old "All the while, Gabrielle watched."
-    new "Y durante todo ese tiempo, Gabrielle observaba."
+    new "В это время, Габриэль наблюдала."
 
     old "She was the match in this town that was waiting to watch someone like me burn up."
-    new "Ella había sido la chispa que esperaba ver arder a alguien como yo en este pueblo."
+    new "Она была той самой \"совой\", что ждала, пока кто-то, вроде меня сгорит."
 
     old "Slowly, the words, the memories—{w}they came flooding back to me."
-    new "Poco a poco, las palabras y los recuerdos...{w} regresaron a mí como una avalancha."
+    new "Медленно, слова, воспоминания-{w}вернулись ко мне."
 
     old "[[ФУМИКО] I mean...she only outed me as a lesbian to the whole class."
-    new "[[ФУМИКО] Quiero decir... ella solo le contó a toda la clase que soy lesbiana."
+    new "[[ФУМИКО] Я имею ввиду...она единственная расскрыла всему классу, что я лесбиянка."
 
     old "[[ФУМИКО] After everything that was happening to me—"
-    new "[[ФУМИКО] Después de todo lo que me estaba pasando..."
+    new "[[ФУМИКО] После всего, что случилось со мной-"
 
     old "[[ФУМИКО] —my dad dying in that hospital, losing my apartment—"
-    new "[[ФУМИКО] ...mi papá muriéndose en el hospital, yo perdiendo el departamento..."
+    new "[[ФУМИКО] -отец, умерший в том госпитале, потеря моей квартиры-"
 
     old "My heart thudded in a low and resonant drumming pattern, as I rambled on."
-    new "Mientras seguía hablando sin parar, mi corazón latía con golpes graves y resonantes, como un tambor."
+    new "Пока я болтала, моё сердце глухо застучало в низком и гулком барабанном ритме." 
 
     old "{i}Shut up.{w} Shut up.{w} Shut up.{/i}"
-    new "{i}Cállate.{w} Cállate.{w} Cállate.{/i}"
+    new "{i}Заткнись.{w} Заткнись.{w} Заткнись.{/i}"
 
     old "[[ФУМИКО] —now, she gets to be President! It's what she wanted after all more than anything else."
-    new "[[ФУМИКО] ...¡y ahora ella se convierte en presidenta! Era lo que más quería en el mundo, después de todo."
+    new "[[ФУМИКО] -и сейчас она стала президентом! В конце концов, это то, что она желала больше всего."
 
     old "Fighting hard against myself, I let out a long, exalted sigh."
-    new "Luchando por controlarme, solté un suspiro largo y entrecortado."
+    new "С трудом с собой совладая, я выдала долгий, повышенный вздох."
 
-    old "{i}I'm like a firecracker. If I don't stop myself now, I'll definitely blow up at МИКА.{/i}"
-    new "{i}Soy como un petardo. Si no me detengo ahora, voy a terminar explotando contra МИКА.{/i}"
+    old "{i}I'm like a firecracker. If I don't stop myself now, I'll definitely blow up at Mika.{/i}"
+    new "{i}{/i}"
 
     old "{i}I need to be good. Good for МИКА's sake.{/i}"
     new "{i}Tengo que portarme bien. Por el bien de МИКА.{/i}"
