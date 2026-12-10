@@ -658,160 +658,160 @@ translate russian strings:
     new "С трудом с собой совладая, я выдала долгий, повышенный вздох."
 
     old "{i}I'm like a firecracker. If I don't stop myself now, I'll definitely blow up at Mika.{/i}"
-    new "{i}{/i}"
+    new "{i}Я как петарда. Если я не остановлюсь сейчас, то точно взорвусь на Мику.{/i}"
 
-    old "{i}I need to be good. Good for МИКА's sake.{/i}"
-    new "{i}Tengo que portarme bien. Por el bien de МИКА.{/i}"
+    old "{i}I need to be good. Good for Mika's sake.{/i}"
+    new "{i}Нужно держать себя в руках. Быть хорошей за ради Мики.{/i}"
 
     old "[[ФУМИКО] After everything we've been through..."
-    new "[[ФУМИКО] Después de todo lo que pasamos..."
+    new "[[ФУМИКО] После всего, через что я прошла..."
 
     old "[[ФУМИКО] I wish I could be a normal person about this. You know, forgive and forget."
-    new "[[ФУМИКО] Ojalá pudiera reaccionar como una persona normal. Ya sabes, perdonar y olvidar."
+    new "[[ФУМИКО] Я надеюсь, что смогу относиться к этому как нормальный человек. Знаешь, простить и забыть. "
 
     old "[[ФУМИКО] But when I think about her, everything I worked so hard to get, knowing that it's gone—"
-    new "[[ФУМИКО] Pero cuando pienso en ella, en todo lo que me costó conseguir lo que tenía y en saber que ahora lo perdí..."
+    new "[[ФУМИКО] Но когда я вспоминаю о ней, всё, что я получила через такие усердия, зная, что этого больше нет-"
 
     old "[[ФУМИКО] —I don't know. {w}I just want to start over."
-    new "[[ФУМИКО] ...no sé. {w}Solo quiero empezar de nuevo."
+    new "[[ФУМИКО] -Я не знаю {w}Я просто хочу начать снова."
 
     old "[[ФУМИКО] In truth, I..."
-    new "[[ФУМИКО] La verdad es que yo..."
+    new "[[ФУМИКО] По правде говоря, я..."
 
     old "{i}I hate it here.{/i}"
-    new "{i}Odio este lugar.{/i}"
+    new "{i}Я ненавижу это место.{/i}"
 
-    old "МИКА glanced at me curiously. Not the way a child would."
-    new "МИКА me miró con curiosidad, pero no como lo haría una niña."
+    old "Mika glanced at me curiously. Not the way a child would."
+    new "Мика взглянула на меня с любопытством. Не так, как бы взглянул ребёнок."
 
     old "No, it was preconceived with judgement, the way an adult would look at their kid while they were throwing a tantrum with no way to calm them down."
-    new "No, era una mirada cargada de juicio: la de una persona adulta hacia su hijo cuando hace un berrinche y no sabe cómo calmarlo."
+    new "Нет, это предвзято, так же предвзято, как взгляд взрослого человека на истерику его чада, которую нельзя остановить."
 
     old "[[МИКА] Well, what comes after this then?"
-    new "[[МИКА] Bueno, ¿y qué viene después de esto?"
+    new "[[МИКА] Ну, и что после будет после этого?"
 
     old "[[ФУМИКО] After this?"
-    new "[[ФУМИКО] ¿Después de esto?"
+    new "[[ФУМИКО] После этого?"
 
     old "[[ФУМИКО] If you're talking about the train, we have until 6:15 to make it there. That'll give me enough time to load my stuff in. I don't want to be late."
-    new "[[ФУМИКО] Si hablas del tren, tenemos hasta las 6:15 para llegar. Así me alcanza el tiempo para subir mis cosas. No quiero llegar tarde."
+    new "[[ФУМИКО] Если ты про поезд, то мы свободны до 6:15. Если прибудем на станцию в это время, то я успею спаковать все свои вещи. Я не хочу опоздать."
 
     old "[[МИКА] I don't mean the train."
-    new "[[МИКА] No me refiero al tren."
+    new "[[МИКА] Я не про поезд."
 
     old "[[МИКА] You know, after all this."
-    new "[[МИКА] Ya sabes, después de todo esto."
+    new "[[МИКА] Ты знаешь, после всего этого."
 
     old "{i}Right, you mean after I get on the train.{/i}"
-    new "{i}Claro, te refieres a después de que suba al tren.{/i}"
+    new "{i}Понятно, ты имеешь ввиду после того, как я сяду в поезд.{/i}"
 
-    old "If I tried to explain it to МИКА..."
-    new "Si intentara explicárselo a МИКА..."
+    old "If I tried to explain it to Mika..."
+    new "Если я попробую объяснить это Мике..."
 
     old "No, it wasn't worth it. Not like this. We had so little time together left as it was."
-    new "No. No valía la pena. No de esta manera. Ya nos quedaba tan poco tiempo juntas..."
+    new "Нет, это того не стоит. Точно не так. У нас осталось так мало времени вместе."
 
     old "Plus, it's not like she would even get it."
-    new "Además, no es que fuera a entenderlo."
+    new "Да и она всё равно не поймёт."
 
     old "Her life was cut out to be alright unlike mine."
-    new "A diferencia de la mía, su vida tenía todo para salir bien."
+    new "Её жизнь, в отличие от моей, была обречена на успех."
 
-    old "Gabrielle did her a favor by only mentioning my name. That meant МИКА wouldn't be bullied."
-    new "Gabrielle le hizo un favor al mencionar solo mi nombre. Así МИКА no sufriría acoso."
+    old "Gabrielle did her a favor by only mentioning my name. That meant Mika wouldn't be bullied."
+    new "Габриэль оказала ей услуга, не упоминая её. Это означало, что над Микой не начали бы издеваться."
 
-    old "I wasn't aware of this until a few days later when I noticed МИКА was ignoring me."
-    new "No lo entendí hasta unos días después, cuando noté que МИКА me estaba evitando."
+    old "I wasn't aware of this until a few days later when I noticed Mika was ignoring me."
+    new "Я об этом не знала, пока спустя пару дней я заметила, что Мика игнорирует меня."
 
     old "Just like the others at least until classes were done and everyone had gone home."
-    new "Igual que los demás, al menos hasta que terminaban las clases y todos se iban a casa."
+    new "Прямо как все остальные, пока занятия не кончились, и все не разошлись по домам."
 
     old "Evidently, no one asked who I was dating and didn't seem to care at all at least when I confronted them."
-    new "Al parecer, nadie le había preguntado con quién estaba saliendo y, cuando los confronté, ni siquiera parecían interesados."
+    new "В конце концов, никто не интересовался с кем я встречаюсь, по крайней мере, когда я их спрашивала об этом."
 
-    old "Of course, none of this was because she cared about МИКА at all."
-    new "Claro que nada de eso se debía a que Gabrielle se preocupara por МИКА."
+    old "Of course, none of this was because she cared about Mika at all."
+    new "Конечно, ничего из этого не было сделано за ради Мики."
 
-    old "She was being tutored by МИКА's mom who was her private violin teacher and had lots of connections in the music industry as a regular donor."
-    new "La mamá de МИКА le daba clases particulares de violín y, como donante habitual, tenía muchos contactos en la industria musical."
+    old "She was being tutored by Mika's mom who was her private violin teacher and had lots of connections in the music industry as a regular donor."
+    new "Игре на скрипке её обучала мама Мики. Она имела обширные связи в музыкальной индустрии, будучи постоянным спонсором."
 
-    old "МИКА would be fine in the end."
-    new "Al final, МИКА estaría bien."
+    old "Mika would be fine in the end."
+    new "С Микой всё будет хорошо."
 
     old "At least for the most part while she still had this town, her parents, and the school to protect her."
-    new "Al menos en su mayor parte, mientras todavía tuviera a este pueblo, a sus padres y a la escuela para protegerla."
+    new "Хотя бы пока она в этом городе, пока у неё есть её родители и школа, что защитят её."
 
     old "{i}But where did that leave me?{/i}"
-    new "{i}¿Pero dónde me dejaba eso a mí?{/i}"
+    new "{i}Но где я в этом уравнении?{/i}"
 
-    old "I blinked, roused by МИКА's voice."
-    new "Parpadeé, sacudida por la voz de МИКА."
+    old "I blinked, roused by Mika's voice."
+    new "Я моргнула, пробудившись от голоса Мики."
 
     old "{i}Evidently, I'm losing my grip on reality.{/i}"
-    new "{i}Está claro que estoy perdiendo el contacto con la realidad.{/i}"
+    new "{i}Я теряю чувство реальности.{/i}"
 
     old "[[ФУМИКО] Ah...sorry...what were we talking about?"
-    new "[[ФУМИКО] Ah... perdón... ¿de qué estábamos hablando?"
+    new "[[ФУМИКО] Ах...прости...о чём мы там говорили?"
 
     old "[[МИКА] What are you planning to do after this?"
-    new "[[МИКА] ¿Qué piensas hacer después de esto?"
+    new "[[МИКА] Что ты будешь делать после этого?"
 
     old "[[ФУМИКО] Well, probably go to Tokyo. "
-    new "[[ФУМИКО] Bueno, probablemente ir a Tokio."
+    new "[[ФУМИКО] Ну, поеду в Токио."
 
     old "{i}What a simple answer.{/i}"
-    new "{i}Qué respuesta tan simple.{/i}"
+    new "{i}Какой простой ответ.{/i}"
 
-    old "Despite my lackluster response, МИКА laughed."
-    new "A pesar de mi respuesta desganada, МИКА se rio."
+    old "Despite my lackluster response, Mika laughed."
+    new "Не смотря на мою вялую реакцию, Мика рассмеялась."
 
     old "[[МИКА] I know that already. You said that over the phone."
-    new "[[МИКА] Eso ya lo sé. Me lo dijiste por teléfono."
+    new "[[МИКА] Я уже это знаю. Ты же сказала мне это по телефону."
 
     old "I scratched the back of my head."
-    new "Me rasqué la nuca."
+    new "Я почесала свой затылок."
 
     old "[[ФУМИКО] Sorry..."
-    new "[[ФУМИКО] Perdón..."
+    new "[[ФУМИКО] Прости..."
 
     old "{i}I did?{/i}"
-    new "{i}¿En serio se lo dije?{/i}"
+    new "{i}Я это сделала?{/i}"
 
     old "[[МИКА] No, that's okay. I get that you're probably nervous."
-    new "[[МИКА] No, está bien. Entiendo que seguramente estás nerviosa."
+    new "[[МИКА] Всё в порядке. Я понимаю, ты просто немного нервничаешь."
 
     old "{i}Isn't that normal?{/i}"
-    new "{i}¿Acaso no es normal?{/i}"
+    new "{i}Это нормально?{/i}"
 
     old "[[МИКА] Well, I just want to let you know that I believe in you."
-    new "[[МИКА] Bueno, solo quiero que sepas que creo en ti."
+    new "[[МИКА] Ну, я просто хотела сказать, что верю в тебя."
 
     old "[[МИКА] I think you'll do wonderful things no matter what, I'm sure of it."
-    new "[[МИКА] Estoy segura de que harás cosas maravillosas, pase lo que pase."
+    new "[[МИКА] Я думаю, что у тебя всё получиться, ни смотря не на что. Я уверена в этом."
 
     old "[[МИКА] Think of it as a chance for you to start over."
-    new "[[МИКА] Piensa que es una oportunidad para empezar de nuevo."
+    new "[[МИКА] Подумай об этом, как о шансе начать сначала."
 
     old "[[МИКА] You'll be all the way in Tokyo with your new, exciting life."
-    new "[[МИКА] Estarás allá en Tokio, viviendo una vida nueva y emocionante."
+    new "[[МИКА] У тебя будет новая, захватывающая жизнь в Токио."
 
     old "She beamed."
-    new "Sonrió de oreja a oreja."
+    new "Она засеяла."
 
-    old "{i}Right, МИКА is a good person.{/i}"
-    new "{i}Es verdad, МИКА es una buena persona.{/i}"
+    old "{i}Right, Mika is a good person.{/i}"
+    new "{i}Ясно, Мика - хороший ччеловек.{/i}"
 
     old "{i}You're getting ahead of yourself again.{/i}"
-    new "{i}Otra vez estás sacando conclusiones antes de tiempo.{/i}"
+    new "{i}Ты опять забегаешь вперёд.{/i}"
 
-    old "{i}Get your confidence back, ФУМИКО.{/i}"
-    new "{i}Recupera la confianza en ti misma, ФУМИКО.{/i}"
+    old "{i}Get your confidence back, Fumiko.{/i}"
+    new "{i}Верни свою уверенность назад, Фумико.{/i}"
 
     old "[[ФУМИКО] You're right..."
-    new "[[ФУМИКО] Tienes razón..."
+    new "[[ФУМИКО] Ты права..."
 
-    old "[[ФУМИКО] Thank you, МИКА."
-    new "[[ФУМИКО] Gracias, МИКА."
+    old "[[ФУМИКО] Thank you, Mika."
+    new "[[ФУМИКО] Спасибо тебе, Мика."
 
     old "I glanced at my watch."
     new "Miré mi reloj."
