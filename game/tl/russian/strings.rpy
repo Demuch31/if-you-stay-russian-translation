@@ -814,139 +814,139 @@ translate russian strings:
     new "[[ФУМИКО] Спасибо тебе, Мика."
 
     old "I glanced at my watch."
-    new "Miré mi reloj."
+    new "Я взглянула на свои часы."
 
     old "It was almost getting to be lunchtime."
-    new "Ya casi era la hora del almuerzo."
+    new "Был почти обед."
 
     old "[[ФУМИКО] Let's go already. It takes half an hour just to walk to the downtown area."
-    new "[[ФУМИКО] Vamos de una vez. Solo llegar caminando al centro nos lleva media hora."
+    new "[[ФУМИКО] Пойдём, уже. Пол часа уйдёт только на то, чтобы дойти до центра города."
 
     old "[[МИКА] Right..."
-    new "[[МИКА] Está bien..."
+    new "[[МИКА] Ага..."
 
     old "She looked down, shuffling her feet into the ground."
-    new "Bajó la mirada y arrastró los pies por el suelo."
+    new "Она посмотрела вниз, топча ногами по земле."
 
     old "The snow moved with her, crunching underneath the weight of her sneakers that were too thin, too porous for the harsh winter that was just starting to take shape."
-    new "La nieve crujía bajo sus zapatillas, demasiado finas y permeables para el invierno cruel que apenas empezaba a hacerse sentir."
+    new "Снег пошёл вместе с ней, хрустя под тяжестью её кросовок, которые были слишком тонкие, для только начинавшейся суровой зимы."
 
     old "I thought about grabbing her hand, but stopped myself, feeling like I would be stepping over boundaries (whose boundaries?) if I even tried to."
-    new "Pensé en tomarle la mano, pero me contuve. Sentía que estaría cruzando ciertos límites (¿los límites de quién?) con solo intentarlo."
+    new "Я думала взять её за руку, но остановила это желание, почувствовав, что я нарушу границы (чьи границы?), даже если лишь попробую."
 
-    old "[[ФУМИКО] МИКА...?"
-    new "[[ФУМИКО] ¿МИКА...?"
+    old "[[ФУМИКО] Mika...?"
+    new "[[ФУМИКО] Мика...?"
 
     old "She was murmuring quietly to herself. She looked just like a deer in headlights."
-    new "Murmuraba algo para sí misma. Parecía un ciervo paralizado por los faros de un auto."
+    new "Она тихонько бормотала себе под нос. Выглядела прямо как олень, ослеплённый фарами."
 
     old "[[МИКА] This...is a date, right?"
-    new "[[МИКА] Esto... es una cita, ¿verdad?"
+    new "[[МИКА] Это...это же свидание, да?"
 
     old "[[МИКА] Ha-ha. Yeah, what am I saying?"
-    new "[[МИКА] Ja, ja. Sí, ¿qué estoy diciendo?"
+    new "[[МИКА] Х-ха-ха. Да что это я вообще говорю?"
 
     old "I nodded."
-    new "Asentí."
+    new "Я кивнула."
 
     old "[[ФУМИКО] Of course this is a date."
-    new "[[ФУМИКО] Claro que es una cita."
+    new "[[ФУМИКО] Конечно же это свидание."
 
-    old "МИКА jumped."
-    new "МИКА dio un respingo."
+    old "Mika jumped."
+    new "Мика подпрыгнула."
 
     old "[[МИКА] Uh, yeah. I know."
-    new "[[МИКА] Eh, sí. Ya lo sé."
+    new "[[МИКА] Д-да. Я знаю."
 
     old "She smiled, looking a bit peeved that I heard her."
-    new "Sonrió, un poco molesta de que la hubiera escuchado."
+    new "Она улыбнулась, выглядя немного раздражённой, из-за того, что я услышала её."
 
     old "I pointed out to the road that was a minute walk away from the playground. It was barely visible from the snow, but you could tell from the blurry traffic lights from afar."
-    new "Señalé el camino que estaba a un minuto a pie del parque. La nieve casi lo ocultaba, pero a lo lejos se distinguían las luces borrosas de los semáforos."
+    new "Я показала на дорогу, которая была в минуте ходьбы от площадки. Её было еле видно из-за снега, но далёкие размытые светофоры указывали, где она лежит."
 
     old "[[ФУМИКО] Where do you want to go by the way?"
-    new "[[ФУМИКО] Por cierto, ¿adónde quieres ir?"
+    new "[[ФУМИКО] Кстати, куда хочешь пойти?"
 
     old "Her eyes glimmered."
-    new "Le brillaron los ojos."
+    new "Её глаза заблестели."
 
     old "[[МИКА] There's a nice cafe that serves cake. I don't know if you've ever been there before."
-    new "[[МИКА] Hay una cafetería muy linda donde sirven tortas. No sé si ya fuiste alguna vez."
+    new "[[МИКА] Здесь есть отличное кафе, в котором подают торты. Не знаю, была ли ты там раньше."
 
     old "Cake, really...?"
-    new "¿Torta, en serio...?"
+    new "Торт, серьёзно...?"
 
     old "[[ФУМИКО] I mean, maybe, but you'll have to be more specific than that."
-    new "[[ФУМИКО] Bueno, tal vez, pero tendrás que ser más específica."
+    new "[[ФУМИКО] Как бы сказать, наверное, но тебе нужно быть более конкретной."
 
     old "[[МИКА] I'll keep it a surprise then. I bet though you haven't been here before. It's a true local cafe, so not everyone knows about it. There shouldn't be anyone there who knows us."
-    new "[[МИКА] Entonces será una sorpresa. Aunque apuesto a que nunca estuviste ahí. Es una cafetería de barrio, así que no todo el mundo la conoce. No debería haber nadie que nos conozca."
+    new "[[МИКА] Оставлю это в секрете. Но ставлю на то, что ты здесь ещё не была. Это самое настоящее местное кафе, так что не каждый о нём осведомлён. Там не должно быть никого, кто нас знает."
 
     old "[[МИКА] PLUS, I got a lil birthday money last month so..."
-    new "[[МИКА] ADEMÁS, el mes pasado me regalaron un poquito de plata por mi cumpleaños, así que..."
+    new "[[МИКА] ПЛЮС, месяц назад я получила деньги на день рождения, так что..."
 
     old "Like a magician hauling out a rabbit from his top hat, she presented her wallet to me, thick with cash."
-    new "Como una maga sacando un conejo de su sombrero, me mostró su billetera, repleta de dinero."
+    new "Прямо как фокусник, достающий кролика с цилиндра, она представила мне свой кошелёк, наполненный наличными."
 
     old "[[МИКА] ...I thought I could treat us both today..."
-    new "[[МИКА] ...pensé que hoy podía invitarte a todo..."
+    new "[[МИКА] ...Я думала, что сегодня смогу угостить нас обоих..."
 
     old "[[МИКА] ...if that's okay..."
-    new "[[МИКА] ...si te parece bien..."
+    new "[[МИКА] ...если это нормально..."
 
     old "[[ФУМИКО] It's really fine..."
-    new "[[ФУМИКО] En serio, está bien..."
+    new "[[ФУМИКО] Да всё хорошо..."
 
     old "[[ФУМИКО] ...let's just go."
-    new "[[ФУМИКО] ...vamos, nada más."
+    new "[[ФУМИКО] ...давай просто пойдём."
 
     old "I blushed, feeling a bit awkward."
-    new "Me sonrojé, sintiéndome un poco incómoda."
+    new "Я покраснела, почувствовав себя слегка неловко."
 
     old "[[МИКА] Okay..."
-    new "[[МИКА] Bueno..."
+    new "[[МИКА] Окей..."
 
     old "She took my sleeve, being careful not to touch my hand, and lead me over the hill."
-    new "Me tomó de la manga, con cuidado de no tocarme la mano, y me guio por la colina."
+    new "Она взяла меня за рукав, стараясь не дотронуться до моей руки, и потащила меня через холм."
 
     old "Even from this distance, her scent was cloyingly sweet, making me almost sick to my stomach."
-    new "Incluso a esa distancia, su aroma era tan empalagosamente dulce que casi me revolvía el estómago."
+    new "Даже с далека, её запах был приторно сладким, от чего меня чуть не стошнило."
 
     old "Eventually though, the winter smell (pines mostly with a touch of sea salt) was enough to hide it and we quickly got onto the main road, headed towards downtown."
-    new "Pero al final el olor del invierno (principalmente pinos, con un toque de sal marina) bastó para disimularlo, y enseguida llegamos a la calle principal rumbo al centro."
+    new "В конце концов, запаха зимы (в большинстве своём сосны и щепотка морской соли) хватало, чтобы скрыть этот запах, и мы быстро продвинулись к главной улице, прямо в сторону центра."
 
     old "Without knowing, I was holding onto my breath, anxious as hell."
-    new "Sin darme cuenta, estaba conteniendo la respiración, muerta de ansiedad."
+    new "Сама того не зная, я затаила дыхание, испытуя ужасную тревогу."
 
     old "{i}Soon, this will be over before you know it.{/i}"
-    new "{i}Pronto todo esto habrá terminado, antes de que te des cuenta.{/i}"
+    new "{i}Скоро, это всё закончится, даже не успеешь оглянуться.{/i}"
 
     old "We arrived at the cafe forty minutes later. Most of that time spent being irrevocably lost."
-    new "Llegamos a la cafetería cuarenta minutos después. Pasamos casi todo ese tiempo completamente perdidas."
+    new "Мы пришли в кафе спустя сорок минут. Большую часть этого времени я была будто потерянной."
 
     old "Because the town was very old, the signs were not in good shape and were clearly due for repainting."
-    new "Como el pueblo era muy antiguo, los carteles estaban deteriorados y necesitaban una buena mano de pintura."
+    new "Из-за того, что город был очень старым, дорожные знаки были не в лучшем состоянии, и нуждались в перекраске."
 
     old "But this town wasn't ever going to."
-    new "Pero este pueblo jamás se tomaría esa molestia."
+    new "Но этот город и не собирался..."
 
     old "It would stay like this forever probably if the people could help it. "
-    new "Probablemente seguiría así para siempre si dependiera de sus habitantes."
+    new "Наверное, он остался бы таким, если бы люди могли это предотвратить."
 
     old "If someone tried to put a new sign up here and replace the old ones, they'd probably see them destroyed by tomorrow. "
-    new "Si alguien pusiera un cartel nuevo para reemplazar los viejos, seguramente al día siguiente ya estaría destrozado."
+    new "Если бы кто-то попытался заменить старый знак на новый, то на следующий день его бы скорее всего снесли."
 
     old "They were fond of their tradition; subsequently, they were fond of the things that represented their tradition."
-    new "Adoraban sus tradiciones y, por lo tanto, también adoraban todo lo que las representaba."
+    new "Они любили свои традиции; следовательно любили всё, что было с ними связанно."
 
     old "By now, I've seen most of what this town has to offer. "
-    new "A estas alturas, ya había visto casi todo lo que este pueblo tenía para ofrecer."
+    new "К этому моменту, я успела увидеть всё, что мог предложить этот город. "
 
     old "And yet, I couldn't help but feel surprised that there was even this cafe here. "
-    new "Y aun así, no podía evitar sorprenderme de que hubiera una cafetería aquí."
+    new "Но я не могла не удивиться, что здесь было это кафе."
 
     old "Concealed between the credit union building and some of the newer residential buildings, the cafe was tucked into a side street that looked like it didn't see much foot traffic regularly."
-    new "Escondida entre la cooperativa de crédito y unos edificios residenciales más nuevos, ocupaba una calle lateral por la que no parecía pasar mucha gente."
+    new ""
 
     old "The sign above the door read COFFEE."
     new "El cartel sobre la puerta decía CAFÉ."
