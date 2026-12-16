@@ -1032,176 +1032,176 @@ translate russian strings:
     old "[[WAITRESS] Oh my, isn't your hair SO fluffy? Come here—!"
     new "[[MESERA] Ах, какие же у тебя ПУШИСТЫЕ волосы. Иди ка сюда-!"
 
-    old "With no regard for personal boundaries, she jammed her hand through МИКА's hair and began combing it with her fingers."
-    new "Наплевав на личные границы, она всунула свою руку прямо в  "
+    old "With no regard for personal boundaries, she jammed her hand through Mika's hair and began combing it with her fingers."
+    new "Наплевав на личные границы, она просунула свою руку через волосы Мики и начала жамкать их своими пальцами."
 
     old "[[WAITRESS] You have to tell me what shampoo you use!"
-    new "[[MESERA] ¡Tienes que decirme qué champú usas!"
+    new "[[MESERA] Ты должна сказать мне каким шампунем пользуешься."
 
-    old "МИКА shrunk in her seat."
-    new "МИКА se encogió en su asiento."
+    old "Mika shrunk in her seat."
+    new "Мика сжалась в своем кресле."
 
     old "[[МИКА] Hi. It's good to see you again, Auntie."
-    new "[[МИКА] Hola. Qué gusto volver a verla, tía."
+    new "[[МИКА] Привет. Рада тебя видеть, Тётя."
 
     old "[[WAITRESS] Who's this by the way?"
-    new "[[MESERA] Por cierto, ¿quién es ella?"
+    new "[[MESERA] Кстати, а это кто?"
 
-    old "[[МИКА] This is ФУМИКО, my g—"
-    new "[[МИКА] Ella es ФУМИКО, mi no..."
+    old "[[МИКА] This is Fumiko, my g—"
+    new "[[МИКА] Это Фумико, моя де-"
 
     old "She stopped herself short, then responded meekly:"
-    new "Se interrumpió de golpe y respondió tímidamente:"
+    new "Она остановила себя, а после покорно ответила:"
 
     old "[[МИКА] She's my classmate."
-    new "[[МИКА] Es mi compañera de clase."
+    new "[[МИКА] Она моя одноклассница."
 
     old "[[ФУМИКО] We're friends. "
-    new "[[ФУМИКО] Somos amigas."
+    new "[[ФУМИКО] Мы с ней друзья."
 
-    old "МИКА nodded, filing away some of her annoyance at me with a single deadly glance."
-    new "МИКА asintió, guardándose su enojo conmigo y lanzándome una única mirada fulminante."
+    old "Mika nodded, filing away some of her annoyance at me with a single deadly glance."
+    new "Мика кивнула, отразив своё раздражение ко меня одним мёртвым взглядом."
 
     old "{i}Is she trying to get me to lie? What's your deal?!{/i}"
-    new "{i}¿Quiere que mienta? ¡¿Qué le pasa?!{/i}"
+    new "{i}Она пытаеться заставить меня врать? Что с ней?!{/i}"
 
     old "[[МИКА] She attends the same class as me. We met when she first transferred into our school last year."
-    new "[[МИКА] Va a mi misma clase. Nos conocimos cuando se transfirió a nuestra escuela el año pasado."
+    new "[[МИКА] Она была в том же классе, что и я. Мы познакомились в прошлом году, когда она перевелась в нашу школу. "
 
     old "[[МИКА] It was funny. She told everyone she was going to be an idol when she introduced herself."
-    new "[[МИКА] Fue gracioso. Cuando se presentó, les dijo a todos que quería convertirse en idol."
+    new "[[МИКА] Было забавно. Она рассказала всем, что собираеться стать айдолом, когда представлялась."
 
-    old "[[МИКА] And now, she's going all the way to Tokyo to make her dreams come true. Right, ФУМИКО?"
-    new "[[МИКА] Y ahora se va hasta Tokio para hacer realidad sus sueños. ¿Verdad, ФУМИКО?"
+    old "[[МИКА] And now, she's going all the way to Tokyo to make her dreams come true. Right, Fumiko?"
+    new "[[МИКА] А теперь она собираеться поехать прямо в Токио, чтобы исполнить свои мечты. Да, Фумико?"
 
-    old "МИКА ribbed me, trying to invite me to talk more."
-    new "МИКА me dio un codazo para animarme a contar algo más."
+    old "Mika ribbed me, trying to invite me to talk more."
+    new "Мика подколола меня, пытаясь заставить меня говорить больше."
 
     old "I nodded but did not nothing else. I was frankly not feeling up to it and clearly the waitress was bored, as she yawned loudly."
-    new "Asentí, pero no hice nada más. Sinceramente, no tenía ganas, y la mesera claramente estaba aburrida: soltó un bostezo enorme."
+    new "Я кивнула, и ничего не сделала. Честно говоря, мне не сильно и хотелось, да и официантке было скуно, ибо она громко зевнула."
 
     old "[[WAITRESS] *yawn* That's nice, dear."
-    new "[[MESERA] *bostezo* Qué lindo, querida."
+    new "[[MESERA] *зевок* Это хорошо, солнышко."
 
     old "[[МИКА] She's a really ambitious person."
-    new "[[МИКА] Es una persona muy ambiciosa."
+    new "[[МИКА] Она очень омбециозный человек."
 
     old "[[МИКА] In comparison, I'm...well...{w}"
-    new "[[МИКА] En comparación, yo soy... bueno...{w}"
+    new "[[МИКА] В сравнении я...ну...{w}"
 
     old "[[МИКА] Um..."
-    new "[[МИКА] Eh..."
+    new "[[МИКА] Эм..."
 
-    old "I stared back at МИКА."
-    new "Me quedé mirando a МИКА."
+    old "I stared back at Mika."
+    new "Я посмотрела назад на Мику."
 
-    old "[[ФУМИКО] Isn't it crazy that I didn't notice МИКА? Even though we were in the same homeroom for all three years."
-    new "[[ФУМИКО] ¿No es increíble que nunca me fijara en МИКА? ¡Y eso que estuvimos en la misma clase los tres años!"
+    old "[[ФУМИКО] Isn't it crazy that I didn't notice Mika? Even though we were in the same homeroom for all three years."
+    new "[[ФУМИКО] Разве это не безумие, что я не замечала Мику? Даже не смотря на то, что мы были в одном классе все эти три года."
 
     old "[[ФУМИКО] If I knew how great she was..."
-    new "[[ФУМИКО] Si hubiera sabido lo maravillosa que era..."
+    new "[[ФУМИКО] Если бы я знала, какая она хорошая..."
 
     old "[[ФУМИКО] ..if I knew, I would have talked to her sooner."
-    new "[[ФУМИКО] ...si lo hubiera sabido, le habría hablado mucho antes."
+    new "[[ФУМИКО] ..если бы я знала, я бы поговорила с ней раньше."
 
     old "[[ФУМИКО] I would have tried being friends with her."
-    new "[[ФУМИКО] Habría intentado ser su amiga."
+    new "[[ФУМИКО] Я бы попробовала стать с ней друзьями."
 
-    old "МИКА shot me a stare like—what the hell are you talking about?"
-    new "МИКА me miró como diciendo: ¿pero qué demonios estás diciendo?"
+    old "Mika shot me a stare like—what the hell are you talking about?"
+    new "Мика прострелила меня взглядом, будто говоря: \"Да что ты тыкое несёшь?\""
 
     old "But she doesn't do anything else, clicking her heels anxiously"
-    new "Pero no hizo nada más; solo golpeaba nerviosamente los tacones contra el suelo."
+    new "Но ничего мне не сделала, лишь нервно стучала каблуком."
 
     old "[[МИКА] She's leaving today for Tokyo, so I want to accompany her before she does."
-    new "[[МИКА] Hoy se va a Tokio, así que quiero acompañarla antes de que se marche."
+    new "[[МИКА] Сегодня она едет в Токио, так что я решила провести с ней немного время перед тем, как она отъедет."
 
     old "[[МИКА] Because we're friends...{w}and that's what friends do for each other."
-    new "[[МИКА] Porque somos amigas...{w} y eso es lo que hacen las amigas la una por la otra."
+    new "[[МИКА] Потому что мы друзья...{w}и это то, что друзья делают друг для друга. "
 
     old "[[МИКА] ..."
     new "[[МИКА] ..."
 
     old "We stared at each other in disbelief. There was nothing to make out of whatever we were telling the woman, and she seemed just as confused as we were."
-    new "Nos miramos sin poder creerlo. Nada de lo que le habíamos dicho a la mujer tenía mucho sentido, y ella parecía tan confundida como nosotras."
+    new "Мы с недоверием уставились друг на друга. В наших словах не было никакого смысла, и казалось, что официантка столь же растерянна, как и мы."
 
     old "But it didn't matter, as her face soon lit up, the front door chiming as a small family walked inside towards one of the empty tables.."
-    new "Pero no importó. Enseguida se le iluminó la cara cuando sonó la campanilla de la entrada y una familia pequeña llegó para sentarse en una de las mesas vacías."
+    new "Но это не имело значение, ибо её лицо повеселело как только раздался дверной звонок, и внутрь зашла семья, направившись в сторону свободного столика."
 
     old "[[WAITRESS] Welcome in! Please, take your seat. I will be with you shortly."
-    new "[[MESERA] ¡Bienvenidos! Por favor, siéntense. En un momentito los atiendo."
+    new "[[MESERA] Добро пожаловать! Прошу, присядте. Я скоро к вам подойду."
 
     old "She turned right back to us."
-    new "Se volvió hacia nosotras."
+    new "Она моментально повернулась к нам."
 
     old "[[WAITRESS] Where were we?"
-    new "[[MESERA] ¿En qué estábamos?"
+    new "[[MESERA] На чём мы остановились?"
 
-    old "[[WAITRESS] Ah, right! МИКА, whatever it is, I'm just happy to see you happy."
-    new "[[MESERA] ¡Ah, claro! МИКА, sea lo que sea, me alegra verte feliz."
+    old "[[WAITRESS] Ah, right! Mika, whatever it is, I'm just happy to see you happy."
+    new "[[MESERA] Ах, точно! Мика, неважно что, но я рада видеть тебя счастливой."
 
     old "She stared hard at me. It's hard to tell if she liked me at all."
-    new "Me miró fijamente. Era difícil saber si yo le caía bien."
+    new "Она пристально уставилась на меня. Тяжело сказать нравлюсь ли я ей вообще."
 
     old "Maybe she knows...?"
-    new "¿Será que lo sabe...?"
+    new "Может она знает...?"
 
     old "[[WAITRESS] Ah right!"
-    new "[[MESERA] ¡Ah, cierto!"
+    new "[[MESERA] Ах, да!"
 
     old "She clapped her hands together."
-    new "Dio una palmada."
+    new "Она схлопнула руки вместе."
 
     old "[[WAITRESS] Let me bring you some coffee. It's on the house."
-    new "[[MESERA] Les voy a traer un poco de café. Invita la casa."
+    new "[[MESERA] Я принесу вам по чашке кофе. Это за счёт заведения."
 
     old "[[МИКА] No, please. I should pay. I'm happy to."
-    new "[[МИКА] No, por favor. Debería pagar yo. Con gusto."
+    new "[[МИКА] Спасибо, но не надо. Я должна заплатить. И сделаю это с удовольствием."
 
     old "[[WAITRESS] Don't be silly. This is the least I can do. "
-    new "[[MESERA] No digas tonterías. Es lo menos que puedo hacer."
+    new "[[MESERA] Не глупи. Это самое малое, что я могу сделать."
 
-    old "МИКА gave a small bow."
-    new "МИКА hizo una pequeña reverencia."
+    old "Mika gave a small bow."
+    new "Мика слегка поклонилась."
 
     old "[[МИКА] Thank you for treating me."
-    new "[[МИКА] Muchas gracias por invitarnos."
+    new "[[МИКА] Спасибо, что угощаешь меня."
 
     old "[[WAITRESS] I'll be back in a minute."
-    new "[[MESERA] Vuelvo enseguida."
+    new "[[MESERA] Вернусь через минутку."
 
     old "She dropped two menus onto the table and sauntered off."
-    new "Dejó dos menús sobre la mesa y se alejó despreocupadamente."
+    new "Она бросила меню на стол и неспешно удалилась."
 
     old "[[ФУМИКО] So um..."
-    new "[[ФУМИКО] Bueno, eh..."
+    new "[[ФУМИКО] Так эм..."
 
     old "[[МИКА] What should I get...?"
-    new "[[МИКА] ¿Qué debería pedir...?"
+    new "[[МИКА] Что же мне выбрать...?"
 
     old "[[ФУМИКО]...never mind."
-    new "[[ФУМИКО] ...olvídalo."
+    new "[[ФУМИКО] ...неважно."
 
     old "I grabbed the other menu on the table and flipped it open."
-    new "Tomé el otro menú de la mesa y lo abrí."
+    new "Я взяла другое меню со стола и развернула его."
 
     old "Besides the cutouts of food, there were lots of color photographs. It made for a very graphic menu."
-    new "Además de fotos recortadas de los platos, había muchas fotografías a color. Era un menú muy visual."
+    new "Кроме вырезок блюд было много разноцветных фотографий. Получилось очень наглядное меню."
 
     old "In one of them, a 20-something girl was surrounded by friends with a bouquet in her hand. "
-    new "En una de ellas, una chica de veintitantos años aparecía rodeada de amigos, con un ramo de flores en las manos."
+    new "На одном из этих фото была 20-ти с чем-то летняя девушка, держащая букет и окруженная друзьями."
 
     old "It was probably the waitress judging by her smile."
-    new "Por su sonrisa, supuse que era la mesera."
+    new "Этой девушкой скорее всего была официантка, судя по её улыбке."
 
     old "I couldn't recognize the person to her left, but I knew the woman on the right so well that it almost hurt to look at her. "
-    new "No reconocí a la persona que estaba a su izquierda, pero conocía tan bien a la mujer de la derecha que casi me dolía mirarla."
+    new "Я не узнала человека слева от неё, но вот женщину по правой я знала настолько хорошо, что было большо смотреть."
 
-    old "МИКА's mom..."
-    new "La mamá de МИКА..."
+    old "Mika's mom..."
+    new "Мама мики..."
 
     old "Recognizable with her wavy, brown hair and her catlike eyes, she looked shyly at the camera, trying to pose right."
-    new "Con su cabello castaño y ondulado y sus ojos felinos, era inconfundible. Miraba tímidamente a la cámara, intentando posar bien."
+    new "Узнаваемая из-за своих волнистых, коричневых волос и её котячьих ушей. Она смотрела "
 
     old "Even though she would have almost been 30 by then, she would fit right in a college campus. There were no imperfections in her skin. Her body was still young, nimble, and thin."
     new "Aunque entonces tendría casi treinta años, podría haber pasado por universitaria. No tenía una sola imperfección en la piel. Su cuerpo seguía siendo joven, ágil y delgado."
