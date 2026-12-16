@@ -946,94 +946,94 @@ translate russian strings:
     new "Но я не могла не удивиться, что здесь было это кафе."
 
     old "Concealed between the credit union building and some of the newer residential buildings, the cafe was tucked into a side street that looked like it didn't see much foot traffic regularly."
-    new ""
+    new "Спрятанное между зданием кредитного союза и несколькими новыми жилыми домами, кафе находилось на боковой улочке, по которой, судя по всему, обычно почти никто не ходил."
 
     old "The sign above the door read COFFEE."
-    new "El cartel sobre la puerta decía CAFÉ."
+    new "На вывеске над дверью было написано COFFEE."
 
     old "How telling."
-    new "Qué descriptivo."
+    new "Как оригинально."
 
     old "I couldn't help but chuckle."
-    new "No pude contener una risita."
+    new "Я не могла сдержать смех."
 
     old "[[МИКА] Something funny?"
-    new "[[МИКА] ¿Algo gracioso?"
+    new "[[МИКА] Что-то смешное?"
 
     old "[[ФУМИКО] Nah, not really."
-    new "[[ФУМИКО] Nah, nada en particular."
+    new "[[ФУМИКО] Не, не то что бы."
 
     old "I pointed towards the sign."
-    new "Señalé el cartel."
+    new "Я указала на вывеску"
 
     old "[[ФУМИКО] I'm guessing that this is the place?"
-    new "[[ФУМИКО] Supongo que este es el lugar, ¿no?"
+    new "[[ФУМИКО] Я так понимаю это то самое место?"
 
     old "[[МИКА] Yup."
-    new "[[МИКА] Sip."
+    new "[[МИКА] Агась."
 
     old "She nodded, as she opened the door for us, aptly letting go of my sleeve, as soon as we crossed over the threshold."
-    new "Asintió mientras nos abría la puerta y, apenas cruzamos el umbral, soltó mi manga con naturalidad."
+    new "Она кивнула, открывая двери, и одпустила мой рукав как только мы переступили через порог."
 
     old "Ding~!"
-    new "¡Tin~!"
+    new "Динь~!"
 
     old "The first thing I thought was that the inside was surprisingly warm."
-    new "Lo primero que pensé fue que adentro hacía un calor sorprendente."
+    new "Первое, что пришло в голову - здесь неожиданно тепло."
 
     old "There was a fair amount of sunlight coming through one of the large glass-pane windows on the other side of the room."
-    new "Entraba bastante luz solar por uno de los grandes ventanales de vidrio al otro lado del salón."
+    new "С другой стороны комнаты, через большое панельное окно проходило немалое количество солнечного света."
 
     old "At the booth by the coffee bar, there were a few retired seniors drinking quietly amongst themselves. "
-    new "Junto a la barra había unos jubilados que tomaban café tranquilamente entre ellos."
+    new "У стенда возле кофейного бара сидело несколько пенсионеров, тихонько что-то попивая."
 
     old "But just as I guessed, judging by its weird location and its weird layout (was that another door on the other side?), the cafe was mostly empty."
-    new "Pero, como suponía por su ubicación y distribución tan extrañas (¿esa era otra puerta al fondo?), la cafetería estaba casi vacía."
+    new "Но как я и ожидала, учитывая странное расположение и планировку здания (это что, была вторая дверь с другой стороны?), в кафе почти никого не было."
 
-    old "МИКА pointed at a table tucked in the corner."
-    new "МИКА señaló una mesa escondida en un rincón."
+    old "Mika pointed at a table tucked in the corner."
+    new "Мика показала на стол в углу."
 
     old "[[МИКА] Let's sit over there."
-    new "[[МИКА] Sentémonos allá."
+    new "[[МИКА] Давай там сядем."
 
     old "[[ФУМИКО] Don't we need to tell someone where we're sitting?"
-    new "[[ФУМИКО] ¿No tenemos que avisarle a alguien dónde nos vamos a sentar?"
+    new "[[ФУМИКО] Разве мы не должны сообщить кому-то где мы сидим?"
 
     old "[[МИКА] No, it's fine. She'll knows we're here."
-    new "[[МИКА] No, está bien. Ella sabrá que estamos acá."
+    new "[[МИКА] Нет, всё нормально. Она поймёт где мы."
 
     old "We got to the table and seated ourselves."
-    new "Llegamos a la mesa y nos sentamos."
+    new "Мы подошли к столу и уселись."
 
     old "Not waiting to raise suspicion, we sat across from each other, not wanting to take the risk of being seen as anything else but as friends."
-    new "Para no levantar sospechas, nos sentamos una frente a la otra. No queríamos correr el riesgo de que alguien nos viera como algo más que amigas."
+    new "Не желая вызвать подозрения, мы сели поперек друг друга, избегая риска, что нас сочтут за больше чем друзей."
 
     old "A minute later, a waitress came up to us, eagerly watching us with her notepad and pen ready."
-    new "Un minuto después, una mesera se acercó con su libreta y su bolígrafo listos, mirándonos con entusiasmo."
+    new "Минуту спустя к нам подошла официантка, внимательно наблюдая за нами с блокнотом и ручкой на готове."
 
     old "Her face was jovial with her hair cut short tidily. Each finger she had was bruised or burnt or cut up differently. "
-    new "Tenía un rostro alegre y el cabello corto y prolijo. Cada dedo mostraba alguna herida, quemadura o cortecito distinto."
+    new "Её лицо выглядело радостным, а волосы были коротко подстриженны. Каждый из её пальцев был по разному порезан, ушиблен или обожжён."
 
     old "But just as I expected her to take our orders, she quickly went onto a rant."
-    new "Pero justo cuando esperaba que tomara nuestro pedido, se largó a hablar sin parar."
+    new "Но как только я подумала, что она возьмёт наш заказ, она тут же начала разглагольствовать."
 
-    old "[[WAITRESS] МИКА-chan. It's been a while! You look so adorable!"
-    new "[[MESERA] ¡МИКА-chan! ¡Cuánto tiempo! ¡Estás adorable!"
+    old "[[WAITRESS] Mika-chan. It's been a while! You look so adorable!"
+    new "[[MESERA] Мика-чан. Сколько лет, сколько зим! Ты выглядишь очаровательно!"
 
     old "[[WAITRESS] You've really grown, haven't you? I remember when you used to fit in the mixing bowl! HA-HA!"
-    new "[[MESERA] ¡Cómo creciste! ¡Me acuerdo de cuando todavía cabías en un bol para mezclar! ¡JA, JA!"
+    new "[[MESERA] Ты так сильно подросла, не так ли? Я помню как ты помещалась в миску для смешивания! ХА-ХА!"
 
     old "[[WAITRESS] How are your parents doing, Dear?"
-    new "[[MESERA] ¿Cómo están tus padres, querida?"
+    new "[[MESERA] Как дела у твоих родителей, Солнышко?"
 
     old "[[WAITRESS] I keep trying to get in touch with your mother, but she's always so busy. Trips to Kyoto, trips to Paris, trips to Morocco. Make a damn trip to my HOUSE if you want to good stuff!"
-    new "[[MESERA] Intento comunicarme con tu madre, pero siempre está ocupadísima. Viaja a Kioto, a París, a Marruecos... ¡Que haga un maldito viaje a MI CASA si quiere probar lo bueno!"
+    new "[[MESERA] Я всё пробую встретиться с твоей мамой, но она всегда занята. Поездки в Киото, в Париж и в Марокко. Организуй чёртову поездку в мой ДОМ, если хочешь чего-то действительно классного."
 
     old "[[WAITRESS] Oh my, isn't your hair SO fluffy? Come here—!"
-    new "[[MESERA] ¡Ay, qué pelo TAN esponjoso tienes! ¡Ven aquí...!"
+    new "[[MESERA] Ах, какие же у тебя ПУШИСТЫЕ волосы. Иди ка сюда-!"
 
     old "With no regard for personal boundaries, she jammed her hand through МИКА's hair and began combing it with her fingers."
-    new "Sin el menor respeto por el espacio personal, metió la mano entre el cabello de МИКА y empezó a peinárselo con los dedos."
+    new "Наплевав на личные границы, она всунула свою руку прямо в  "
 
     old "[[WAITRESS] You have to tell me what shampoo you use!"
     new "[[MESERA] ¡Tienes que decirme qué champú usas!"
