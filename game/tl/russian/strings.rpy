@@ -1201,97 +1201,97 @@ translate russian strings:
     new "Мама мики..."
 
     old "Recognizable with her wavy, brown hair and her catlike eyes, she looked shyly at the camera, trying to pose right."
-    new "Узнаваемая из-за своих волнистых, коричневых волос и её котячьих ушей. Она смотрела "
+    new "Узнаваемая из-за своих волнистых, коричневых волос и её котячьих ушей. Она застенчиво смотрела в камеру, пытаясь правильно позировать. "
 
     old "Even though she would have almost been 30 by then, she would fit right in a college campus. There were no imperfections in her skin. Her body was still young, nimble, and thin."
-    new "Aunque entonces tendría casi treinta años, podría haber pasado por universitaria. No tenía una sola imperfección en la piel. Su cuerpo seguía siendo joven, ágil y delgado."
+    new "Даже не смотря на то, что к тому моменту ей было практически тридцать, она бы прекрасно вписалась в кампус колледжа. Её кожа была идеальной, а тело молодым, гибким и худым."
 
-    old "She was beautiful just like МИКА. Both of them could get modeling jobs tomorrow without a problem (if they had the right attitude for it). "
-    new "Era hermosa, igual que МИКА. Las dos podrían conseguir trabajo como modelos mañana mismo sin problemas (si tuvieran la actitud adecuada)."
+    old "She was beautiful just like Mika. Both of them could get modeling jobs tomorrow without a problem (if they had the right attitude for it). "
+    new "Она была такой же прекрасной как и Мика. Они обе могли получить работу моделью хоть завтра, без каких-либо проблем (конечно, если бы они имели желание)."
 
-    old "Though, not like МИКА at all, she was wearing much flashier clothes that didn't leave much up to the imagination. At least by my standard."
-    new "Pero, a diferencia de МИКА, llevaba ropa mucho más llamativa, que dejaba poco a la imaginación. Al menos según mis criterios."
+    old "Though, not like Mika at all, she was wearing much flashier clothes that didn't leave much up to the imagination. At least by my standard."
+    new "Правда, по сравнению с Микой, она была одета намного вызывающе - её наряд не оставлял ничего на воображение, как минимум по моим стандартам."
 
-    old "I could never see МИКА wear something like this. "
-    new "Jamás podría imaginarme a МИКА usando algo así."
+    old "I could never see Mika wear something like this. "
+    new "Не могу представить, чтобы Мика надела такое."
 
-    old "Then again, maybe when МИКА turns 30, maybe she'll have a whole new sense of fashion. "
-    new "Aunque, quién sabe, tal vez al cumplir treinta años tenga un estilo completamente nuevo."
+    old "Then again, maybe when Mika turns 30, maybe she'll have a whole new sense of fashion. "
+    new "С другой стороны, возможно, когда Мике стукнет за тридцать, она изменит своё чувство стиля. "
 
-    old "МИКА would still be beautiful though. No matter what she wears."
-    new "De todos modos, МИКА seguiría siendo hermosa. No importaba qué llevara puesto."
+    old "Mika would still be beautiful though. No matter what she wears."
+    new "Не смотря на это, она всегда будет прекрасной. Неважно, во что она будет одета."
 
     old "A cup of coffee landed right over where I was looking."
-    new "Una taza de café aterrizó justo sobre el lugar que estaba mirando."
+    new "Чашка кофе приземлилась прямо туда, куда был направлен мой взгляд."
 
     old "[[WAITRESS] Done looking?"
-    new "[[MESERA] ¿Terminaste de mirar?"
+    new "[[MESERA] Насмотрелась?"
 
     old "My face flushed."
-    new "Sentí que se me encendía la cara."
+    new "Я покраснела."
 
     old "From the corner of my eye, I could tell the waitress was smirking."
-    new "Por el rabillo del ojo noté que la mesera sonreía con picardía."
+    new "Краем глаза я заметила ухмыляющиеся лицо официантки. "
 
     old "Is she getting the wrong idea? I guess I WAS staring at the menu intently..."
-    new "¿Se estará haciendo una idea equivocada? Supongo que SÍ estaba mirando el menú con mucha atención..."
+    new "Может она что-то поняла? Кажется я ДЕЙСТВИТЕЛЬНО слишком пристально вглядывалась в меню..."
 
     old "[[ФУМИКО] Yup. I think so."
-    new "[[ФУМИКО] Sip. Eso creo."
+    new "[[ФУМИКО] Ага. Думаю, да."
 
     old "I flipped as quickly as I could through the pages."
-    new "Pasé las páginas lo más rápido que pude."
+    new "Я пролистала меню настолько быстро, насколько смогла."
 
     old "Not feeling confident in my choices, I went for Lunch Special  #1. "
-    new "Como ninguna opción me convencía demasiado, elegí el almuerzo especial n.º 1."
+    new "Не быв настолько уверенной я своем выборе, я остановилась на Специальном Обеде № 1"
 
-    old "МИКА leaned over my side, trying to help me. Immediately, my heart started to race. "
-    new "МИКА se inclinó hacia mi lado para ayudarme. Enseguida, el corazón empezó a latirme a toda velocidad."
+    old "Mika leaned over my side, trying to help me. Immediately, my heart started to race. "
+    new "Мика наклонилась в мою сторону, пытаясь помочь. Сразу же, моё сердце начало колотиться."
 
     old "{i}Does she know? No, she can't possibly.{i} "
-    new "{i}¿Lo sabe? No, es imposible que lo sepa.{i}"
+    new "{i}Она знает? Нет, она не может знать.{i}"
 
     old "Right, we never did anything in the end besides some kissing."
-    new "Claro, al final nunca hicimos nada aparte de besarnos algunas veces."
+    new "Да, мы же ничего такого не делали, кроме поцелуев."
 
     old "I was always too nervous to make a move. Nervous that I'd get caught."
-    new "Siempre me ponía demasiado nerviosa para tomar la iniciativa. Me daba miedo que nos descubrieran."
+    new "Я всегда боялась сделать шаг. Боялась, что меня споймают."
 
     old "(But so what. You're young and when you like a girl, when a body meets a body—)"
-    new "(Pero, ¿y qué? Eres joven, y cuando te gusta una chica, cuando un cuerpo se encuentra con otro...)"
+    new "(Но какая разница. Ты молодая и когда тебе нравится девушка, когда ваши тела встречаются-)"
 
-    old "[[МИКА] Um, ФУМИКО..."
-    new "[[МИКА] Eh, ФУМИКО..."
+    old "[[МИКА] Um, Fumiko..."
+    new "[[МИКА] Эм, Фумико..."
 
     old "[[ФУМИКО] I'm okay with anything. Don't worry about me."
-    new "[[ФУМИКО] Cualquier cosa me viene bien. No te preocupes por mí."
+    new "[[ФУМИКО] Мне пойдёт что угодно, не переживай."
 
     old "I was feeling a cold sweat coming on. It took everything in me to calm down. "
-    new "Empecé a sentir un sudor frío. Me costó horrores tranquilizarme."
+    new "Я почувствовала холодных пот на спине. Мне пришлось приложить все усилия, чтобы успокоиться."
 
     old "[[МИКА] Alright, what about the cake? Did you want to order that now or later?"
-    new "[[МИКА] Bueno, ¿y la torta? ¿Quieres pedirla ahora o más tarde?"
+    new "[[МИКА] Так, а что там на счёт торта? Хочешь заказать его сейчас или потом?"
 
     old "[[ФУМИКО] I don't really know if I can afford it at this rate."
-    new "[[ФУМИКО] A este paso, no sé si me la puedo permitir."
+    new "[[ФУМИКО] Даже не знаю, по карману ли мне он."
 
     old "[[МИКА] If it's money, I can cover us. I told you I got—"
-    new "[[МИКА] Si es por dinero, puedo pagar por las dos. Te dije que me habían..."
+    new "[[МИКА] Если дело в деньгах, то я заплачу за нас обоих. Я же тебе уже сказала, я получила-"
 
     old "[[ФУМИКО] It's not money! It's just—"
-    new "[[ФУМИКО] ¡No es por el dinero! Es solo que..."
+    new "[[ФУМИКО] Дело не в деньгах! Просто-"
 
     old "I lingered for a moment, unsure what I was ready to tell her."
-    new "Me quedé callada un momento, sin saber qué estaba dispuesta a contarle."
+    new "Я задержалась на секунду, не зная что ей ответить."
 
     old "With a sigh, I slumped into my seat further."
-    new "Suspiré y me hundí un poco más en el asiento."
+    new "Вздохнув, я ещё больше опустилась в кресло."
 
     old "[[ФУМИКО] Order the cake. I'll have a bite on the side."
-    new "[[ФУМИКО] Pide la torta. Yo probaré un poquito."
+    new "[[ФУМИКО] Заказывай. Я попробую кусочек."
 
     old "[[МИКА] Huh..."
-    new "[[МИКА] Ah..."
+    new "[[МИКА] Хах..."
 
     old "The waitress clicked her pen, impatiently tapping the nib onto the paper, making black streaks that looked like char falling off the grill. "
     new "La mesera hizo clic con su bolígrafo y golpeó impaciente la punta contra el papel, dejando rayas negras como restos de carbón caídos de una parrilla."
