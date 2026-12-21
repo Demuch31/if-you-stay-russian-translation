@@ -1294,121 +1294,121 @@ translate russian strings:
     new "[[МИКА] Хах..."
 
     old "The waitress clicked her pen, impatiently tapping the nib onto the paper, making black streaks that looked like char falling off the grill. "
-    new "La mesera hizo clic con su bolígrafo y golpeó impaciente la punta contra el papel, dejando rayas negras como restos de carbón caídos de una parrilla."
+    new "Официантка щёлкнула ручкой, и постукивая ею по бумаге, наводила чёрные полоски, которые выглядели как уголь, выпадающий из гриля."
 
     old "[[WAITRESS] Anything else?"
-    new "[[MESERA] ¿Algo más?"
+    new "[[MESERA] Что нибудь ещё?"
 
     old "[[МИКА] Ah..em...hamburger steak please. That's it..."
-    new "[[МИКА] Ah... eh... un filete de hamburguesa, por favor. Eso es todo..."
+    new "[[МИКА] А...эм...гамбургер пожалуйста. Это всё..."
 
     old "[[WAITRESS] All right."
-    new "[[MESERA] Muy bien."
+    new "[[MESERA] Хорошо."
 
     old "She clawed the menus out of our hands. "
-    new "Nos arrebató los menús de las manos."
+    new "Она вырвала меню с наших рук."
 
     old "[[WAITRESS] I'll be back shortly."
-    new "[[MESERA] Vuelvo en un ratito."
+    new "[[MESERA] Скоро вернусь."
 
     old "She walked away from the table."
-    new "Se alejó de la mesa."
+    new "Она отошла от нашего столика."
 
-    old "I glanced at МИКА. "
-    new "Miré a МИКА."
+    old "I glanced at Mika. "
+    new "Я взглянула на Мику."
 
     old "She looked displeased. I couldn't tell what I did wrong. Not at least this time around."
-    new "Parecía disgustada. No lograba entender qué había hecho mal. Al menos, esta vez no."
+    new "Она выглядела недовольной. Даже не знаю, что я сделала не так. По крайней мере, в этот раз."
 
     old "[[ФУМИКО] No cake?"
-    new "[[ФУМИКО] ¿No vas a pedir torta?"
+    new "[[ФУМИКО] Без торта?"
 
     old "[[МИКА] There's no reason to get it if it's just me."
-    new "[[МИКА] No tiene sentido pedirla si voy a comerla sola."
+    new "[[МИКА] Нет смысла его брать, если есть буду только я."
 
     old "[[ФУМИКО] I'd said I'd have a bite."
-    new "[[ФУМИКО] Te dije que probaría un poquito."
+    new "[[ФУМИКО] Я же сказала, что наткушу кусочек."
 
     old "[[МИКА] If it's money we're talking about, I can cover you. I already told you this..."
-    new "[[МИКА] Si hablamos de dinero, puedo pagarte. Ya te lo dije..."
+    new "[[МИКА] Если дело в деньгах, то я заплачу. Я это тебе уже говорила..."
 
     old "[[МИКА] I'm the one who invited you out. I'm the one who wanted cake. So if you can't afford it—"
-    new "[[МИКА] Yo fui quien te invitó a salir. Yo soy la que quería torta. Así que, si no puedes pagarla..."
+    new "[[МИКА] Это я пригласила тебя сюда. Это я хотела поесть торт. Так что если ты не можешь его себе позволить-"
 
     old "[[ФУМИКО] It's...it's not about money."
-    new "[[ФУМИКО] No... no se trata del dinero."
+    new "[[ФУМИКО] Нет...нет дело не в деньгах."
 
     old "Her voice grew quiet."
-    new "Se le apagó la voz."
+    new "Она притихла."
 
     old "[[ФУМИКО] I'm watching my weight. I want to be 5kg lighter."
-    new "[[ФУМИКО] Estoy cuidando mi peso. Quiero bajar cinco kilos."
+    new "[[ФУМИКО] Я слежу за своей фигурой, хочу похудеть на 5 килограмм."
 
     old "I felt myself cringing from saying it out loud."
-    new "Me dio vergüenza apenas lo dije en voz alta."
+    new "Я почувствовала смущение от того, что произнесла это вслух."
 
     old "It was something I usually kept to myself."
-    new "Era algo que normalmente me guardaba para mí."
+    new "Обычно я держу это в себе."
 
     old "[[МИКА] You're fine as you are though."
-    new "[[МИКА] Pero estás bien tal como eres."
+    new "[[МИКА] Ты и так прекрасна."
 
     old "She inspected me sincerely, which made me blush. "
-    new "Me observó con sinceridad, y eso me hizo sonrojar."
+    new "Она пристально осмотрела меня, от чего я покраснела."
 
     old "[[МИКА] I don't see what's the problem with just maintaining your current weight. You're healthy, but I guess I'm not a doctor."
-    new "[[МИКА] No veo qué tiene de malo mantener tu peso actual. Estás sana, aunque supongo que no soy médica."
+    new "[[МИКА] Не вижу проблемы с тем, чтобы оставить всё как есть. Хоть я и не доктор, но ты полностью здоровая."
 
     old "She sighed, fixing up her hair."
-    new "Suspiró y se acomodó el cabello."
+    new "Она вздохнула, поправляя свои волосы."
 
-    old "[[МИКА] But really, you should stop being so hard on yourself, ФУМИКО."
-    new "[[МИКА] Pero, en serio, deberías dejar de ser tan dura contigo misma, ФУМИКО."
+    old "[[МИКА] But really, you should stop being so hard on yourself, Fumiko."
+    new "[[МИКА] Честно говоря, тебе стоит перестать быть такой строгой к себе, Фумико."
 
     old "{i}You may be right, but if I even want to have a chance out there...{/i}"
-    new "{i}Puede que tengas razón, pero si quiero tener siquiera una oportunidad allá...{/i}"
+    new "{i}Наверное ты права, но если я хочу иметь шанс там...{/i}"
 
-    old "Unlike МИКА and her mom, who both had great bodies without even having to try, I always struggled to keep my weight, which was ironic since Dad was never great about cooking at home and usually never had money for me to cook food at home by myself."
-    new "A diferencia de МИКА y su mamá, que tenían cuerpos estupendos sin esforzarse siquiera, a mí siempre me costó mantener mi peso. Era irónico, porque papá nunca cocinaba bien en casa y casi nunca tenía dinero para que yo pudiera prepararme comida."
+    old "Unlike Mika and her mom, who both had great bodies without even having to try, I always struggled to keep my weight, which was ironic since Dad was never great about cooking at home and usually never had money for me to cook food at home by myself."
+    new "В отличие от Мики и её мамы, что без каких либо стараний имели отличные тела, мне всегда с трудом приходилось поддерживать свой вес. Это всё иронично, так как отец никогда не был хорош в готовке и не имел денег на то, чтобы я готовила дома."
 
     old "Because of that, most of my diet consisted of rice balls and pastries, neither which were very healthy if you were eating them three times a day."
-    new "Por eso mi alimentación consistía sobre todo en bolas de arroz y facturas, ninguna de las cuales era muy saludable si las comías tres veces al día."
+    new "Из-за этого, в большинсте своём моя диета состоит из рисовых шариков и выпечки, и ни одно, ни другое не было полезно для организма, если есть их по 3 раза в день."
 
     old "I can lose this weight if I try really hard."
-    new "Puedo bajar de peso si me esfuerzo de verdad."
+    new "Я могу сбросить этот вес, если сильно постараюсь."
 
     old "Without a real income and bills to pay, that means I'll have to eat lean and healthy."
-    new "Sin ingresos estables y con cuentas por pagar, tendré que comer de manera sencilla y saludable."
+    new "Без дохода и с необходимостью выплачивать счета, мне придёться есть скромно и полезно."
 
     old "{i}Ugh...I just want to eat cake though...{/i}"
-    new "{i}Uf... aunque lo único que quiero es comer torta...{/i}"
+    new "{i}Мм...Но я просто хочу поесть тортик...{/i}"
 
     old "[[МИКА] ...you're really serious about this idol business, huh?"
-    new "[[МИКА] ...de verdad te tomas muy en serio eso de ser idol, ¿eh?"
+    new "[[МИКА] ...а ты серьёзно относишься к айдол сфере, хах?"
 
     old "[[ФУМИКО] Of course."
-    new "[[ФУМИКО] Por supuesto."
+    new "[[ФУМИКО] Конечно."
 
     old "I nodded, wiping my lips before she could see I was drooling."
-    new "Asentí y me limpié los labios antes de que notara que estaba babeando."
+    new "Я кивнула и вытерла губы, пока она не заметила, что у меня из рта течёт слюна."
 
     old "[[МИКА] That makes sense. You've been working really hard."
-    new "[[МИКА] Tiene sentido. Te esforzaste muchísimo."
+    new "[[МИКА] В этом есть смысл. Ты тяжело трудилась."
 
     old "[[МИКА] I mean, you've done a lot to get this far."
-    new "[[МИКА] Quiero decir, hiciste muchas cosas para llegar hasta aquí."
+    new "[[МИКА] В смысле, ты много чего сделала, чтобы дойти до этого."
 
-    old "[[МИКА] ФУМИКО...?"
-    new "[[МИКА] ¿ФУМИКО...?"
+    old "[[МИКА] Fumiko...?"
+    new "[[МИКА] Фумико...?"
 
     old "[[МИКА] Were you upset back there?"
-    new "[[МИКА] ¿Te molestó lo de antes?"
+    new "[[МИКА] Ты там расстроилась."
 
     old "[[ФУМИКО] Hm? No, why would I be?"
-    new "[[ФУМИКО] ¿Mmm? No, ¿por qué me molestaría?"
+    new "[[ФУМИКО] Хм? Да нет. А должна?"
 
     old "[[МИКА] When I didn't know what to call you back there—"
-    new "[[МИКА] Cuando no sabía cómo presentarte frente a ella..."
+    new "[[МИКА] "
 
     old "[[ФУМИКО] No, that makes sense...I mean obviously you can't just outright SAY it."
     new "[[ФУМИКО] No, es lógico... digo, obviamente no puedes DECIRLO así como así."
